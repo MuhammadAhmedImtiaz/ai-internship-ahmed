@@ -1,0 +1,2 @@
+Endpoint,Total Requests,P50 Latency (ms),P90 Latency (ms),P99 Latency (ms),Throughput (req/s)
+/api/v1/sentiment,50,2323.12,2334.39,2342.27,0.44
